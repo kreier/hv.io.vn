@@ -30,5 +30,5 @@ nav:
   - Home: index.md
   - About: about.md
   - Docs:
-      - Overview: docs/overview.md
-      - Setup: docs/setup.md
+      - Overview: overview.md
+      - Setup: setup.md
